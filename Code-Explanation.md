@@ -15,6 +15,8 @@ In this part, the game ends when the snake hits its body or obstacles. The line 
 
 In this part, the snake body is defined and created by using “*” and in a dark grey colour. The next part creates the movement of the head of the snake according to the direction inputted. For example, if the direction is right, then “>” will be written at the point of the head of the snake.
 
+# Line 150 - 177
+
 [[images/line150-177.PNG]]
 In this part of the code, when the snake is fed, a new randomize location of the food and also a new randomized location of an obstacle will be declared. In the line of codes where the new location of the obstacle is declared, it can be seen that there is a line where the program would not allow the location of the next obstacle to spawn at the position as to where the food is spawned.
 
