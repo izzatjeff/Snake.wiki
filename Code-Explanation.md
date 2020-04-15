@@ -1,19 +1,4 @@
-# Line 85-108
-[[images/line85.png]]
 
-In this part, while the conditions are true, the loop reads what direction of arrow key is inputted by user. Console.ReadKey is used to read the key pressed by user. If the user uses left key, the head of the snake will go left.
-# Line 110 - 114 
-[[images/line110.png]]
-
-In this part, the code ensures that the head of the snake v will spawn/be created at one point of the body of “*”. The next line initializes the direction that is inputted. The following line moves the head of the snake in the direction inputted by the user.
-# Line 122-133
-[[images/line122.png]]
-
-In this part, the game ends when the snake hits its body or obstacles. The line “Game over!” is then written and displays the score. If the userPoints are less than 0, userPoints = 0. 
-# Line 140-147
-[[images/line140.png]]
-
-In this part, the snake body is defined and created by using “*” and in a dark grey colour. The next part creates the movement of the head of the snake according to the direction inputted. For example, if the direction is right, then “>” will be written at the point of the head of the snake.
 
 # Line 150 - 177
 
