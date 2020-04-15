@@ -1,0 +1,5 @@
+In this part of the code, when the snake is fed, a new randomize location of the food and also a new randomized location of an obstacle will be declared. In the line of codes where the new location of the obstacle is declared, it can be seen that there is a line where the program would not allow the location of the next obstacle to spawn at the position as to where the food is spawned.
+
+As for this line of codes, this will make the snake as if it is moving. Also, this code will substitute the body parts of the snake which is “*” into a blank space “ “. This line of code will also prevent the snake body to go all over the program as it will substitute the “*” with a blank space.
+
+For this part, this line of codes will work as a timer for the food to disappear after a certain amount of time. After a certain amount of time, it will spawn at another randomized location.
