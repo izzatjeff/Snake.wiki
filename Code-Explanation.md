@@ -2,7 +2,7 @@
 [[images/line85.png]]
 
 In this part, while the conditions are true, the loop reads what direction of arrow key is inputted by user. Console.ReadKey is used to read the key pressed by user. If the user uses left key, the head of the snake will go left.
-# Line 150 - 177
+# Line 110 - 114 
 [[images/line110.png]]
 
 In this part, the code ensures that the head of the snake v will spawn/be created at one point of the body of “*”. The next line initializes the direction that is inputted. The following line moves the head of the snake in the direction inputted by the user.
